@@ -66,7 +66,7 @@ And its intermediary representation would be:
 * hours: {false, false, [8]}
 * day of month: {true, false, []}
 * month: {true, false, []}
-* day of week: {false, false, [5]}
+* day of week: {false, false, [6]}
 * year: {true, false, []}
 
 
